@@ -1,0 +1,32 @@
+CONFIGURACIÓN GIT Y SUBIDA A GITHUB
+==================================
+
+1. Configura tu identidad:
+   git config --global user.name "Torfel0312"
+   git config --global user.email "felipe.torresp@gmail.com"
+
+2. Entra a la carpeta del proyecto:
+   cd modulo5_ecommerce_admin_productos
+
+3. Inicializa Git:
+   git init
+
+4. Agrega los archivos:
+   git add .
+
+5. Crea el primer commit:
+   git commit -m "feat: proyecto ecommerce modulo 5 con admin de productos MVC"
+
+6. Crea en GitHub el repositorio:
+   modulo5-ecommerce-admin-productos
+
+7. Conecta el remoto:
+   git remote add origin https://github.com/Torfel0312/modulo5-ecommerce-admin-productos.git
+
+8. Cambia la rama principal a main:
+   git branch -M main
+
+9. Sube el proyecto:
+   git push -u origin main
+
+10. Coloca la URL del repositorio en README.md.
